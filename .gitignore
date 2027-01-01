@@ -1,0 +1,4 @@
+BepInEx/
+*.exe
+*.zip
+__pycache__/
